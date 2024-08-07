@@ -1,4 +1,4 @@
-Aardvark.Rendering 5.5 migrates to .NET 8 and Aardvark.Base 5.3. Apart from the [changes in Aardvark.Base 5.3](https://github.com/aardvark-platform/aardvark.base/wiki/Aardvark-5.3-changelog) some breaking change in this release may require manual intervention.
+Aardvark.Rendering 5.5 migrates to .NET 8 and Aardvark.Base 5.3. Apart from the [changes in Aardvark.Base 5.3](https://github.com/aardvark-platform/aardvark.base/wiki/Aardvark-5.3-changelog) some breaking changes in this release may require manual intervention.
 
 ## Font provider
 Custom fonts are now retrieved and bundled at compile time via the [Aardvark.FontProvider type providers](https://github.com/aardvark-community/aardvark.fontprovider). The `FontSquirrel` and `GoogleFonts` modules have been removed. Either use the predefined fonts from the `DefaultFonts` module or a provider instead:
