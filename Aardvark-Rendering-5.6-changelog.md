@@ -45,7 +45,7 @@ Adding ImGui to an application is easy:
     let cmd = RenderCommand.Ordered [scene; gui]
     window.Scene <- Sg.execute cmd
     ```
-    Note that `Aardvark.ImGui.Instance` implements `ISg` and can be added to the scene graph directly. Make sure that the GUI is rendered after the rest of the scene graph by using render commands.
+    Note that `Aardvark.Rendering.ImGui.Instance` implements `ISg` and can be added to the scene graph directly. Make sure that the GUI is rendered after the rest of the scene graph by using render commands.
 
 ## Vulkan backend improvements
 This release comes with new features and substantial internal changes to the Vulkan backend improving both performance and reliability.
