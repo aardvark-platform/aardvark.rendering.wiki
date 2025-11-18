@@ -23,12 +23,12 @@ This will search the specified assembly and its dependencies recursively for sha
 The new [FShade 5.7 release](https://github.com/krauthaufen/FShade/releases/tag/5.7.0) comes with many more changes and improvements such as support for 8-bit and 16-bit integers and color types. Refer to the release notes for a complete list.
 
 ## ImGui integration
-Aardvark.ImGui is a wrapper and an Aardvark backend for the excellent [Dear ImGui](https://github.com/ocornut/imgui) library. It allows users to quickly build GUIs for their applications without having to worry about state synchronization between the application and the user interface.
+Aardvark.Rendering.ImGui is a wrapper and an Aardvark backend for the excellent [Dear ImGui](https://github.com/ocornut/imgui) library. It allows users to quickly build GUIs for their applications without having to worry about state synchronization between the application and the user interface.
 
 The integration of ImGui into Aardvark.Rendering means that users may enrich their demo applications showcasing rendering techniques with a proper GUI without having to rely on [Aardvark.Media](https://github.com/aardvark-platform/aardvark.media), which is often overkill for simple demo controls. Various examples in Aardvark.Rendering have been improved with simple user interfaces, most notably the [reversed depth example](https://github.com/aardvark-platform/aardvark.rendering/blob/master/src/Examples%20(netcore)/37%20-%20ReversedDepth/Program.fs).
 
 Adding ImGui to an application is easy:
-1. Reference `Aardvark.ImGui` in your project.
+1. Reference `Aardvark.Rendering.ImGui` in your project.
 1. Initialize ImGui for your window:
     ```fsharp
     use gui = window.InitializeImGui()
@@ -39,7 +39,7 @@ Adding ImGui to an application is easy:
     gui.Render <- fun () ->
         ImGui.ShowDemoWindow()
     ```
-    This function is called every frame to render the GUI. The methods from the `ImGui` class contain all the relevant widgets and controls. For convenience, Aardvark.ImGui provides variants for `cval` and other Aardvark-specific types. As a reference, take a look at the demo window and [its source code](https://github.com/ocornut/imgui/blob/master/imgui_demo.cpp).
+    This function is called every frame to render the GUI. The methods from the `ImGui` class contain all the relevant widgets and controls. For convenience, Aardvark.Rendering.ImGui provides variants for `cval` and other Aardvark-specific types. As a reference, take a look at the demo window and [its source code](https://github.com/ocornut/imgui/blob/master/imgui_demo.cpp).
 1. Add the GUI to your scene graph:
     ```fsharp
     let cmd = RenderCommand.Ordered [scene; gui]
