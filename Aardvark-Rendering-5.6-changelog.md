@@ -110,9 +110,9 @@ In addition to the removal of the double-as-float feature in FShade shaders, thi
 * `TextureParams.empty` &rarr; `TextureParams.None`
 * `TextureParams.srgb` &rarr; `TextureParams.PreferSrgb`
 * `TextureParams.compressed` &rarr; `TextureParams.Compress`
-* `TextureParams.mipmapped` &rarr; `TextureParamsWantMipMaps`
-* `TextureParams.mipmappedSrgb` &rarr; `TextureParamsWantMipMaps ||| TextureParams.PreferSrgb`
-* `TextureParams.mipmappedCompressed` &rarr; `TextureParamsWantMipMaps ||| TextureParams.Compress`
+* `TextureParams.mipmapped` &rarr; `TextureParams.WantMipMaps`
+* `TextureParams.mipmappedSrgb` &rarr; `TextureParams.WantMipMaps ||| TextureParams.PreferSrgb`
+* `TextureParams.mipmappedCompressed` &rarr; `TextureParams.WantMipMaps ||| TextureParams.Compress`
 
 If you use `TextureParams` to construct a `PixTexture2d` or`FileTexture` with mipmapping, consider using the constructor accepting a boolean parameter `wantMipMaps` instead. This parameter is optional and `true` by default. For example:
 ```fsharp
